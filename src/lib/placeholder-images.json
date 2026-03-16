@@ -1,0 +1,44 @@
+[
+  {
+    "id": "movie-poster-1",
+    "description": "Poster for Kalki 2898-AD",
+    "imageUrl": "https://picsum.photos/seed/kalki/400/600",
+    "imageHint": "futuristic warrior"
+  },
+  {
+    "id": "movie-poster-2",
+    "description": "Poster for Pushpa 2: The Rule",
+    "imageUrl": "https://storage.googleapis.com/studiostack-asset-content/projects/w2o4jdsz9b/assets/d986bd3d-6b58-45e0-8208-8422e11899e4",
+    "imageHint": "fierce gangster"
+  },
+  {
+    "id": "movie-poster-3",
+    "description": "Poster for Indian 2",
+    "imageUrl": "https://picsum.photos/seed/indian2/400/600",
+    "imageHint": "vigilante justice"
+  },
+  {
+    "id": "movie-poster-4",
+    "description": "Poster for Devara: Part 1",
+    "imageUrl": "https://picsum.photos/seed/devara/400/600",
+    "imageHint": "ocean storm"
+  },
+  {
+    "id": "movie-poster-5",
+    "description": "Poster for Thangalaan",
+    "imageUrl": "https://picsum.photos/seed/thangalaan/400/600",
+    "imageHint": "tribal chief"
+  },
+  {
+    "id": "movie-poster-6",
+    "description": "Poster for Game Changer",
+    "imageUrl": "https://picsum.photos/seed/gamechanger/400/600",
+    "imageHint": "political candidate"
+  },
+  {
+    "id": "avatar-1",
+    "description": "User profile avatar",
+    "imageUrl": "https://picsum.photos/seed/avatar1/200/200",
+    "imageHint": "profile person"
+  }
+]
